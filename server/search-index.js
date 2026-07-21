@@ -54,6 +54,10 @@ export class SearchIndex {
     `);
   }
 
+  clearAll() {
+    this.db.exec("DELETE FROM memories");
+  }
+
   indexMemory(project, target, content, category) {
     this._insert.run(project, target, category || null, content);
   }

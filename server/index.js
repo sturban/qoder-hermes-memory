@@ -24,7 +24,8 @@ const projectStore = new MemoryStore(
 );
 const searchIndex = new SearchIndex(join(MEMORY_DIR, "memory.db"));
 
-// Sync existing markdown into search index on startup
+// Rebuild search index from markdown (source of truth) on startup
+searchIndex.clearAll();
 for (const [store, project] of [[globalStore, null], [projectStore, PROJECT_NAME]]) {
   for (const target of ["memory", "user"]) {
     const entries = store.list(target);
