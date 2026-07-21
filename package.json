@@ -1,0 +1,20 @@
+{
+  "name": "qoder-hermes-memory",
+  "version": "0.1.0",
+  "description": "Persistent memory for Qoder CLI. Markdown-backed memory with FTS5 search, ported from pi-hermes-memory.",
+  "author": {
+    "name": "sturban"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "qoder-hermes-memory-mcp": "server/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "better-sqlite3": "^12.9.0"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true
+  }
+}

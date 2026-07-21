@@ -1,0 +1,10 @@
+{
+  "name": "qoder-hermes-memory",
+  "version": "0.1.0",
+  "description": "Persistent memory for Qoder CLI — markdown-backed memory with FTS5 search, ported from pi-hermes-memory.",
+  "author": { "name": "sturban" },
+  "license": "MIT",
+  "homepage": "https://github.com/sturban/qoder-hermes-memory",
+  "repository": "https://github.com/sturban/qoder-hermes-memory",
+  "keywords": ["qoder", "plugin", "memory", "persistent", "fts5"]
+}

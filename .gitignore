@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+memory.db
+memory.db-wal
+memory.db-shm
