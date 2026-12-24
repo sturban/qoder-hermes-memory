@@ -12,11 +12,11 @@ const PROJECT_NAME = (process.cwd().split(/[\\/]/).pop()) || "default";
 
 function readMemories(file) {
   if (!existsSync(file)) return [];
-  const raw = readFileSync(file, "utf8");
+  const raw = readFileSync(file, "utf8").replace(/\r\n/g, "\n");
   return raw
     .split("\n§\n")
     .filter(Boolean)
-    .map((b) => b.replace(/\s*<!--[^>]*-->/, "").trim())
+    .map((b) => b.replace(/<!--[\s\S]*?-->/g, "").trim())
     .filter(Boolean);
 }
 
