@@ -10,9 +10,9 @@ function today() {
 
 function parseEntries(raw) {
   if (!raw.trim()) return [];
-  return raw.split(DELIMITER).filter(Boolean).map((block) => {
+  return raw.replace(/\r\n/g, "\n").split(DELIMITER).filter(Boolean).map((block) => {
     const match = block.match(META_RE);
-    const text = block.replace(META_RE, "").trim();
+    const text = block.replace(META_RE, "").replace(/<!--[\s\S]*?-->/g, "").trim();
     return {
       text,
       created: match?.[1] || today(),
